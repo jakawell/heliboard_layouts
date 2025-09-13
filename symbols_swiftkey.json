@@ -1,0 +1,207 @@
+[
+  [
+    { "label": "#" },
+    {
+      "label": "1",
+      "type":"numeric",
+      "popup": { 
+        "relevant": [
+          { "label": "¹" },
+          { "label": "½" },
+          { "label": "⅓" },
+          { "label": "¼" },
+          { "label": "⅛" }
+        ]
+      }
+    },
+    {
+      "label": "2",
+      "type":"numeric",
+      "popup": { 
+        "relevant": [
+          { "label": "²" },
+          { "label": "⅔" },
+          { "label": "½" }
+        ]
+      }
+    },
+    {
+      "label": "3",
+      "type":"numeric",
+      "popup": { 
+        "relevant": [
+          { "label": "³" },
+          { "label": "¾" },
+          { "label": "⅜" },
+          { "label": "⅓" }
+        ]
+      }
+    },
+    { "label": "$$$" },
+    { "label": "&" },
+    { "label": "_" },
+    {
+      "label": "-",
+      "popup": {
+        "relevant": [
+          { "label": "–" },
+          { "label": "—" }
+        ]
+      }
+    },
+    {
+      "label": "?",
+      "popup": {
+        "relevant": [
+          { "label": "¿" }
+        ]
+      }
+    }
+  ],
+  [
+    { "label": "@" },
+    {
+      "label": "4",
+      "type":"numeric",
+      "popup": {
+        "relevant": [
+          { "label": "⁴" },
+          { "label": "¼" }
+        ]
+      }
+    },
+    {
+      "label": "5",
+      "type":"numeric",
+      "popup": {
+        "relevant": [
+          { "label": "⁵" },
+          { "label": "⅝" }
+        ]
+      }
+    },
+    {
+      "label": "6",
+      "type":"numeric",
+      "popup": {
+        "relevant": [
+          { "label": "⁶" }
+        ]
+      }
+    },
+    {
+      "label": "(",
+      "popup": {
+        "relevant": [
+          { "label": "[" },
+          { "label": "{" },
+          { "label": "<" }
+        ]
+      }
+    },
+    {
+      "label": ")",
+      "popup": {
+        "relevant": [
+          { "label": "]" },
+          { "label": "}" },
+          { "label": ">" }
+        ]
+      }
+    },
+    {
+      "label": "=",
+      "popup": {
+        "relevant": [
+          { "label": "≠" },
+          { "label": "≈" }
+        ]
+      }
+    },
+    {
+      "label": "+",
+      "popup": {
+        "relevant": [
+          { "label": "±" }
+        ]
+      }
+    },
+    {
+      "label": "!",
+      "popup": {
+        "relevant": [
+          { "label": "¡" }
+        ]
+      }
+    }
+  ],
+  [
+    {
+      "label": "7",
+      "type":"numeric",
+      "popup": {
+        "relevant": [
+          { "label": "⁷" },
+          { "label": "⅞" }
+        ]
+      }
+    },
+    {
+      "label": "8",
+      "type":"numeric",
+      "popup": {
+        "relevant": [
+          { "label": "⁸" },
+          { "label": "⅛" }
+        ]
+      }
+    },
+    {
+      "label": "9",
+      "type":"numeric",
+      "popup": {
+        "relevant": [
+          { "label": "⁹" }
+        ]
+      }
+    },
+    {
+      "label": "'",
+      "popup": {
+        "relevant": [
+          { "label": "′" },
+          { "label": "’" },
+          { "label": "‹" },
+          { "label": "›" },
+          { "label": "†" },
+          { "label": "‡" }
+        ]
+      }
+    },
+    {
+      "label": ":",
+      "popup": {
+        "relevant": [
+          { "label": ";" }
+        ]
+      }
+    },
+    {
+      "label": "%",
+      "popup": {
+        "relevant": [
+          { "label": "‰" }
+        ]
+      }
+    },
+    {
+      "label": "/",
+      "popup": {
+        "relevant": [
+          { "label": "\\" },
+          { "label": "÷" }
+        ]
+      }
+    }
+  ]
+]
